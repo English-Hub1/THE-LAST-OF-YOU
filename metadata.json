@@ -1,0 +1,6 @@
+{
+  "name": "The Last of You — Expanded Edition",
+  "description": "Expanded literary novel, audiobook production suite, and YouTube companion for The Last of You by Walusimbi Leon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
